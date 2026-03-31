@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>File Upload</title>
+</head>
+<body>
+
+<h2>Select a file</h2>
+
+<input type="file" id="fileInput">
+
+<script>
+  const input = document.getElementById('fileInput');
+
+  input.addEventListener('change', function () {
+    const file = input.files[0];
+    if (file) {
+      console.log("File name:", file.name);
+      console.log("File type:", file.type);
+      console.log("File size:", file.size);
+    }
+  });
+</script>
+
+</body>
+</html>
