@@ -3,7 +3,14 @@
   <body>
       <h1>PoC</h1>
       <script>
-      window.onload = function(){iabSDKJSBridge.onLoadUrlChanged("https://www.example.com");}
+      window.onload = function(){
+        while(true){
+        if(iabSDKJSBridge){
+        iabSDKJSBridge.onLoadUrlChanged("https://www.example.com");
+        break;
+        }
+        }
+      }
       </script>
   </body>
 </html>
