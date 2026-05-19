@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+  <body>
+      <h1>PoC</h1>
+      <script>
+      window.onload = function(){
+       const checkBridge = setInterval(() => {
+        if(window.iabSDKJSBridge){
+        iabSDKJSBridge.onLoadUrlChanged("https://www.example.com");
+        }
+         clearInterval(checkBridge);
+        },200);
+      }
+      </script>
+  </body>
+</html>
